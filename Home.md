@@ -18,17 +18,37 @@ A simple use of markdown
 Simple tables and ascii art diagrams and code block, and inline (a.k.a. span) quote 
 =====================================================================================================
 
+```
+                                     +--------------+ 
+  +---------+                        |              | 
+  |this is  |                        |              | 
+  |an ascii |                        |              | 
+  |diagram  ------------------------>|              | 
+  |         |                        |              | 
+  +---+-----+                        |              | 
+      |                              |              | 
+      |                              |              | 
+  +--++-----+                        |              | 
+  |made via |                        |              | 
+  |vim      |                        |              | 
+  |drawit   ------------------------>|              | 
+  |         |                        |              | 
+  +---------+                        |              | 
+                                     +--------------+ 
+                                                      
+```
+
 - Simple tables and ascii art diagrams should be used often in documentations. 
     * Do not often use image links (`![](relative_path.png)`
         + In general, do not often use links, they are fragile. 
         + Also, images cannot be modified easily, and their details cannot be easily version controlled.  
- 
-- We often need inline quote, because the backward slashes are used in file paths for MS Windows.    
+
+- We often need inline quotes, because the backward slashes are used in file paths for MS Windows.    
 
 - "Code block by indent" is too fragile in native text 
     * Perhaps it is OK if we can strictly follow the rule "no 'free' paragraph"; but for now, it is better avoid anything that is not intuitively clear.
 
-- Backward slashes are too tedious to use, because it is used to escape a single symbol
+- "Backward slashes" are too tedious to use, because it is used to escape a single symbol
 
 
 Why github
